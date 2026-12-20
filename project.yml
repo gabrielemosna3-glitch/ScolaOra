@@ -1,0 +1,33 @@
+name: ScolaOra
+options:
+  bundleIdPrefix: com.gabriele.scolaora
+  deploymentTarget:
+    iOS: "16.2"
+settings:
+  SWIFT_VERSION: "5.9"
+
+targets:
+  ScolaOraApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: ScolaOraApp
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.gabriele.scolaora.app
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_KEY_CFBundleDisplayName: ScolaOra
+      INFOPLIST_KEY_NSSupportsLiveActivities: YES
+      INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    dependencies:
+      - target: ScolaOraWidget
+
+  ScolaOraWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: ScolaOraWidget
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.gabriele.scolaora.app.widget
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_KEY_NSSupportsLiveActivities: YES
+      INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier: com.apple.widgetkit-extension

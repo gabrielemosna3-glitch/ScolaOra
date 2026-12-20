@@ -1,0 +1,8 @@
+[
+  { "id": "barilla-spaghetti-5", "brand": "Barilla", "shape": "Spaghetti n. 5", "alDenteMinutes": 9, "normalMinutes": 10 },
+  { "id": "dececco-spaghetti-12", "brand": "De Cecco", "shape": "Spaghetti n. 12", "alDenteMinutes": 10, "normalMinutes": 12 },
+  { "id": "rummo-rigatoni-50", "brand": "Rummo", "shape": "Rigatoni n. 50", "alDenteMinutes": 11, "normalMinutes": 13 },
+  { "id": "molisana-penne-20", "brand": "La Molisana", "shape": "Penne Rigate n. 20", "alDenteMinutes": 11, "normalMinutes": 12 },
+  { "id": "garofalo-fusilli-14", "brand": "Garofalo", "shape": "Fusilli Lunghi n. 14", "alDenteMinutes": 12, "normalMinutes": 13 },
+  { "id": "dececco-mezze-maniche-84", "brand": "De Cecco", "shape": "Mezze Maniche n. 84", "alDenteMinutes": 11, "normalMinutes": 12 }
+]
