@@ -5,7 +5,7 @@ struct MainTabView: View {
     
     var body: some View {
         TabView {
-            ContentView() // La tua vista Timer esistente
+            HomeSearchView()
                 .tabItem {
                     Label("Timer", systemImage: "timer")
                 }
