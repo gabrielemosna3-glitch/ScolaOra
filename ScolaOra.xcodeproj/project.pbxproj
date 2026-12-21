@@ -53,6 +53,7 @@
 		7E3DCC2EE9D91A6F33969CED /* PastaAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PastaAttributes.swift; sourceTree = "<group>"; };
 		82040E0A50A7F72AD4AFE6DE /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
 		97EEF88BAAC8563AA4975B18 /* ScolaOraLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScolaOraLiveActivity.swift; sourceTree = "<group>"; };
+		9FC36F8E4E67AF98D3E11D7A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		B7D796D068A55E4162A19F6E /* ScolaOraWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = ScolaOraWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		C10B55A369EAA8AF7FB94864 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
 		DF180BA7DC1ACA283E3FCADF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -86,6 +87,7 @@
 		C77C1C67C94EF0DC3DD8F0A7 /* ScolaOraWidget */ = {
 			isa = PBXGroup;
 			children = (
+				9FC36F8E4E67AF98D3E11D7A /* Info.plist */,
 				3BE8E78E12AB2523B20AA44A /* Media.xcassets */,
 				E28D3D091D0CF6AD433335AA /* PastaAttributes.swift */,
 				97EEF88BAAC8563AA4975B18 /* ScolaOraLiveActivity.swift */,
@@ -231,6 +233,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScolaOraWidget/Info.plist;
 				INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
 				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -386,6 +389,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScolaOraWidget/Info.plist;
 				INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
 				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
