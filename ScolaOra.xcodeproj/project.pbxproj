@@ -7,7 +7,15 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		44614CA39E668D80443420A8 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10B55A369EAA8AF7FB94864 /* MainTabView.swift */; };
+		595BEB6742E25F60C02FEA20 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF180BA7DC1ACA283E3FCADF /* ContentView.swift */; };
+		5C2BA02A52CAEC8A15043925 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82040E0A50A7F72AD4AFE6DE /* ProfileView.swift */; };
+		683603F57811875196FD9F32 /* ScolaOraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C06930C398F1659857A810B /* ScolaOraApp.swift */; };
+		8B70DD0332C2CBC59CB48720 /* LocalAccountManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36CD3C8BD3580FDA060F574E /* LocalAccountManager.swift */; };
+		9534A595428D4EF9A67DD029 /* Media.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3BE8E78E12AB2523B20AA44A /* Media.xcassets */; };
 		C40179271872BFF95BDA4056 /* ScolaOraLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97EEF88BAAC8563AA4975B18 /* ScolaOraLiveActivity.swift */; };
+		C7A3DAAC811E874F50CAE3E2 /* PastaAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E3DCC2EE9D91A6F33969CED /* PastaAttributes.swift */; };
+		C7C79D8B8AEEAB2C811D2F68 /* pasta.json in Resources */ = {isa = PBXBuildFile; fileRef = 6AB076D07441F9BA8E1190D0 /* pasta.json */; };
 		D2071E4133CA3E1827D36809 /* ScolaOraWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B7D796D068A55E4162A19F6E /* ScolaOraWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		E0FDF94FB5691EA571DBA8CF /* PastaAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28D3D091D0CF6AD433335AA /* PastaAttributes.swift */; };
 /* End PBXBuildFile section */
@@ -38,8 +46,16 @@
 
 /* Begin PBXFileReference section */
 		1C5122311BC3149E636BB256 /* ScolaOraApp.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ScolaOraApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		36CD3C8BD3580FDA060F574E /* LocalAccountManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalAccountManager.swift; sourceTree = "<group>"; };
+		3BE8E78E12AB2523B20AA44A /* Media.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Media.xcassets; sourceTree = "<group>"; };
+		5C06930C398F1659857A810B /* ScolaOraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScolaOraApp.swift; sourceTree = "<group>"; };
+		6AB076D07441F9BA8E1190D0 /* pasta.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = pasta.json; sourceTree = "<group>"; };
+		7E3DCC2EE9D91A6F33969CED /* PastaAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PastaAttributes.swift; sourceTree = "<group>"; };
+		82040E0A50A7F72AD4AFE6DE /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
 		97EEF88BAAC8563AA4975B18 /* ScolaOraLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScolaOraLiveActivity.swift; sourceTree = "<group>"; };
 		B7D796D068A55E4162A19F6E /* ScolaOraWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = ScolaOraWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		C10B55A369EAA8AF7FB94864 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		DF180BA7DC1ACA283E3FCADF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		E28D3D091D0CF6AD433335AA /* PastaAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PastaAttributes.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -47,6 +63,13 @@
 		AEA5F6AA4A2EE410AEA28A73 /* ScolaOraApp */ = {
 			isa = PBXGroup;
 			children = (
+				DF180BA7DC1ACA283E3FCADF /* ContentView.swift */,
+				36CD3C8BD3580FDA060F574E /* LocalAccountManager.swift */,
+				C10B55A369EAA8AF7FB94864 /* MainTabView.swift */,
+				6AB076D07441F9BA8E1190D0 /* pasta.json */,
+				7E3DCC2EE9D91A6F33969CED /* PastaAttributes.swift */,
+				82040E0A50A7F72AD4AFE6DE /* ProfileView.swift */,
+				5C06930C398F1659857A810B /* ScolaOraApp.swift */,
 			);
 			path = ScolaOraApp;
 			sourceTree = "<group>";
@@ -63,6 +86,7 @@
 		C77C1C67C94EF0DC3DD8F0A7 /* ScolaOraWidget */ = {
 			isa = PBXGroup;
 			children = (
+				3BE8E78E12AB2523B20AA44A /* Media.xcassets */,
 				E28D3D091D0CF6AD433335AA /* PastaAttributes.swift */,
 				97EEF88BAAC8563AA4975B18 /* ScolaOraLiveActivity.swift */,
 			);
@@ -86,6 +110,7 @@
 			buildConfigurationList = EA19D8F68C19E13931839C59 /* Build configuration list for PBXNativeTarget "ScolaOraApp" */;
 			buildPhases = (
 				E40E19DE9108AC146D2A2C65 /* Sources */,
+				A2E34D54210BD0210D2B39D4 /* Resources */,
 				5C439F12ACCCB52AA8501A90 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
@@ -105,6 +130,7 @@
 			buildConfigurationList = 8DECAE411B3A869E4824ED70 /* Build configuration list for PBXNativeTarget "ScolaOraWidget" */;
 			buildPhases = (
 				76439DB4FC7CEA8B321047F1 /* Sources */,
+				589C06AF82440DADCF2FC9D6 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -148,6 +174,25 @@
 		};
 /* End PBXProject section */
 
+/* Begin PBXResourcesBuildPhase section */
+		589C06AF82440DADCF2FC9D6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9534A595428D4EF9A67DD029 /* Media.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2E34D54210BD0210D2B39D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C7C79D8B8AEEAB2C811D2F68 /* pasta.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		76439DB4FC7CEA8B321047F1 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -162,6 +207,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				595BEB6742E25F60C02FEA20 /* ContentView.swift in Sources */,
+				8B70DD0332C2CBC59CB48720 /* LocalAccountManager.swift in Sources */,
+				44614CA39E668D80443420A8 /* MainTabView.swift in Sources */,
+				C7A3DAAC811E874F50CAE3E2 /* PastaAttributes.swift in Sources */,
+				5C2BA02A52CAEC8A15043925 /* ProfileView.swift in Sources */,
+				683603F57811875196FD9F32 /* ScolaOraApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
