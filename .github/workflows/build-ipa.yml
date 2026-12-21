@@ -1,0 +1,38 @@
+name: Build ScolaOra IPA (Unsigned)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build unsigned app
+        run: |
+          xcodebuild \
+            -project ScolaOra.xcodeproj \
+            -scheme ScolaOraApp \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            clean build
+
+      - name: Package IPA (no widget)
+        run: |
+          rm -rf Payload ScolaOra_NoWidget.ipa
+          mkdir -p Payload
+          cp -r build/Build/Products/Release-iphoneos/ScolaOraApp.app Payload/
+          rm -rf Payload/ScolaOraApp.app/PlugIns
+          zip -r ScolaOra_NoWidget.ipa Payload
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ScolaOra_NoWidget
+          path: ScolaOra_NoWidget.ipa
